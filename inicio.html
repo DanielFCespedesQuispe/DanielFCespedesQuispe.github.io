@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Dashboards</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body onload="protegerPagina()"> 
+
+    <!-- ================= HEADER ================= -->
+    <header class="main-header">
+        <div class="container header-content">
+
+            <!-- LOGO -->
+            <div class="logo-container">
+                <img 
+                    src="https://siicyt.umsa.bo/web/image/website/1/logo/UMSA-ASDI?unique=4bb10f9"
+                    alt="Logo UMSA ASDI"
+                    class="logo-umsa"
+                >
+            </div>
+
+            <!-- TÍTULO -->
+            <h1>Dashboards y registros - Gestión de calidad UMSA/ASDI</h1>
+
+            <!-- BOTÓN -->
+            <button id="btnLogout" onclick="cerrarSesion()" class="btn-secondary">
+                Cerrar Sesión
+            </button>
+
+        </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main class="container">
+
+        <!-- ================= DASHBOARDS ================= -->
+        <section id="dashboards" class="section">
+            <h2 class="section-title">Dashboards diseñados y cargados</h2>
+
+            <div class="grid-container">
+
+                <article class="card">
+                    <div class="card-icon">📈</div>
+                    <h3>Evaluación de la calidad</h3>
+                    <p>Dashboard aplicado para analizar la gestión de la investigación e innovación del programa UMSA/ASDI</p>
+                    <a href="https://repositorio-dashboard-umsa.shinyapps.io/DashboardPrincipal/" target="_blank" class="btn">
+                        Ver Dashboard
+                    </a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">📘</div>
+                    <h3>Divulgación científica en la UMSA</h3>
+                    <p>Resultados de la encuesta aplicada a investigadores de la Universidad Mayor de San Andrés</p>
+                    <a href="https://repositorio-dashboard-umsa.shinyapps.io/innovacion/" target="_blank" class="btn">
+                        Ver Dashboard
+                    </a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🌎</div>
+                    <h3>Divulgación a Nivel Nacional</h3>
+                    <p>Mapa nacional y métricas de divulgación científica por departamentos.</p>
+                    <a href="https://repositorio-dashboard-umsa.shinyapps.io/Innovacion_nacional/" target="_blank" class="btn">
+                        Ver Dashboard
+                    </a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">📝</div>
+                    <h3>Modelo SERVQUAL</h3>
+                    <p>Análisis SERVQUAL para medir la calidad percibida en servicios institucionales.</p>
+                    <a href="https://repositorio-dashboard-umsa.shinyapps.io/Modelo-Servqual/" target="_blank" class="btn">
+                        Ver Dashboard
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- ================= TABLAS ================= -->
+        <section id="datos" class="section">
+            <h2 class="section-title">📂 Tablas de Datos (Fuentes)</h2>
+
+            <div class="grid-container">
+
+                <article class="card data-card">
+                    <div class="card-icon">📊</div>
+                    <h3>Evaluación de la Calidad</h3>
+                    <p>Tablas del dashboard:</p>
+                    <div class="subcard-container">
+                        <div class="subcard"><a href="https://docs.google.com/spreadsheets/d/1kFmbjgtLP8Y9BQ5kUDjq3SnEF68W7Oki/edit?usp=sharing">Subprograma</a></div>
+                        <div class="subcard"><a href="https://docs.google.com/spreadsheets/d/1ROIfOsof5yE9x2lV3QGpmXa7GA-i3bat/edit?usp=sharing">Miembros</a></div>
+                        <div class="subcard"><a href="https://docs.google.com/spreadsheets/d/1RoCX11m4EjAOalL9b8rlCmh5S0SAQQps/edit?usp=sharing">Reconocimientos</a></div>
+                        <div class="subcard"><a href="https://docs.google.com/spreadsheets/d/1nsq1X-cEXfhwsyy_Tg03zr1mjyBQ3giT/edit?usp=sharing">Eventos</a></div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>&copy; 2024 - Portafolio de Análisis de Datos</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

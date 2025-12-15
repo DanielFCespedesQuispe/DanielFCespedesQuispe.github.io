@@ -1,0 +1,263 @@
+/* ================================
+   VARIABLES DE COLORES (UMSA–ASDI)
+================================= */
+:root {
+    /* Colores institucionales */
+    --color-primary: #00568D;     /* Azul Suecia */
+    --color-secondary: #02578E;   /* Azul complementario */
+    --color-accent: #FFCF00;      /* Amarillo Suecia */
+
+    /* Fondos */
+    --color-bg: #F5F7FA;
+    --color-white: #FFFFFF;
+
+    /* Texto */
+    --color-dark: #2F2F2F;
+
+    /* Estados */
+    --color-error: #DC3545;
+    --color-success: #28A745;
+}
+
+/* ================================
+   RESET Y ESTILOS GENERALES
+================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* ================================
+   HEADER
+================================= */
+.main-header {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 15px 0;
+    border-bottom: 5px solid var(--color-accent);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header h1 {
+    font-size: 1.8rem;
+}
+
+/* ================================
+   LOGIN / REGISTRO
+================================= */
+.login-body {
+    background: linear-gradient(
+        135deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-container {
+    background-color: var(--color-white);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 10px;
+    color: var(--color-primary);
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+/* ================================
+   MENSAJES
+================================= */
+.error-msg {
+    color: var(--color-error);
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.success-msg {
+    color: var(--color-success);
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.register-link {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+.register-link a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* ================================
+   BOTONES
+================================= */
+.btn,
+.btn-login,
+.btn-secondary {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    text-align: center;
+}
+
+.btn,
+.btn-login {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn:hover,
+.btn-login:hover {
+    background-color: var(--color-secondary);
+}
+
+.btn-login {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-secondary {
+    background-color: var(--color-accent);
+    color: var(--color-dark);
+}
+
+.btn-secondary:hover {
+    background-color: #e6b800;
+}
+
+/* ================================
+   CONTENIDO PRINCIPAL
+================================= */
+.section {
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: var(--color-primary);
+    border-bottom: 3px solid var(--color-accent);
+    padding-bottom: 5px;
+}
+
+/* ================================
+   GRID Y TARJETAS
+================================= */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--color-white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+    border-top: 4px solid var(--color-accent);
+}
+
+.card h3 {
+    margin: 10px 0;
+    color: var(--color-dark);
+}
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: var(--color-primary);
+}
+
+/* ================================
+   FOOTER
+================================= */
+footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+/* ================================
+   RESPONSIVE
+================================= */
+@media (max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-content button {
+        margin-top: 10px;
+    }
+
+    .login-container {
+        margin: 20px;
+    }
+}

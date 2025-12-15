@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="login-body">
+
+    <div class="login-container">
+        <h2>Crear Nueva Cuenta</h2>
+        <p>Ingrese su usuario y contraseña para acceder</p>
+        
+        <form id="registerForm">
+            <div class="input-group">
+                <label for="regUsuario">Nuevo Usuario</label>
+                <input type="text" id="regUsuario" required placeholder="Escriba su nombre de usuario">
+            </div>
+            
+            <div class="input-group">
+                <label for="regPassword">Contraseña</label>
+                <input type="password" id="regPassword" required placeholder="Ingrese una contraseña">
+            </div>
+
+            <div class="input-group">
+                <label for="confirmPassword">Confirmar Contraseña</label>
+                <input type="password" id="confirmPassword" required placeholder="Reingrese la contraseña">
+            </div>
+            
+            <button type="submit" class="btn-login">Registrarse</button>
+            
+            <p id="regError" class="error-msg" style="display: none;"></p>
+            <p id="regSuccess" class="success-msg" style="display: none;">¡Cuenta creada! Redirigiendo...</p>
+        </form>
+
+        <div class="register-link">
+            <p>¿Ya tienes cuenta? <a href="index.html">Inicie Sesion</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
